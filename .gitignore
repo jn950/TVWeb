@@ -1,0 +1,23 @@
+# ---- 构建产物 ----
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- 本机配置 ----
+local.properties
+*.iml
+.idea/
+
+# ---- 签名与密钥（切勿提交） ----
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.keystore.bak
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
