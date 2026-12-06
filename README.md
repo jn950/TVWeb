@@ -88,12 +88,12 @@ keytool -genkeypair -v -keystore livetv.keystore -alias livetv ^
 
 | 路径 | 说明 |
 |---|---|
-| `app/src/main/java/tv/net/live/MainActivity.java` | 全部逻辑：WebView 控制、按键处理、频道列表、遮罩与浮层 |
+| `app/src/main/java/tv/web/live/MainActivity.java` | 全部逻辑：WebView 控制、按键处理、频道列表、遮罩与浮层 |
 | `app/src/main/assets/inject.js` | 注入网页的脚本：视频全屏、频道/清晰度/EPG 桥接 |
 | `app/src/main/res/values/strings.xml` | 应用名等字符串资源 |
 | `app/src/main/res/drawable-nodpi/` | 图标与 TV 横幅 |
 | `app/src/main/AndroidManifest.xml` | 横屏、`singleTask`、支持 Leanback 启动器 |
-| `app/build.gradle` | 包名 `tv.net.live`、`minSdk 21`、`targetSdk 34`、签名与构建配置 |
+| `app/build.gradle` | 包名 `tv.web.live`、`minSdk 27`、`targetSdk 34`、签名与构建配置 |
 
 ## 技术要点
 
